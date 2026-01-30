@@ -1,0 +1,22 @@
+RAI Prototype Instructions for Karan:
+
+1. Setup:
+   - Copy .env.template to .env
+   - Add your WANDB_API_KEY and OPENAI_API_KEY
+   - Set WANDB_TEAM_NAME if using a team
+
+2. Run:
+   - python run_app.py
+   - OR: streamlit run app.py
+
+3. Test Flow:
+   - Go to Phase 1: Build
+   - Configure app (RAG is the only fully implemented type)
+   - Chat with the RAG chatbot using the test prompts or custom messages
+   - Check W&B Weave dashboard for traces
+
+4. Key Features:
+   - Real RAG pipeline with OpenAI embeddings
+   - Multi-turn conversation with the RAG chatbot
+   - Weave tracing of all steps
+   - Company knowledge base simulation

@@ -1,0 +1,11 @@
+text,label,confidence
+"I love this new AI assistant! It's so helpful and accurate.","positive",0.95
+"This chatbot is terrible, it never understands what I'm asking.","negative",0.92
+"The response was okay, not great but not bad either.","neutral",0.78
+"Amazing work on the RAG implementation, very impressive results.","positive",0.89
+"I'm not sure if this is working correctly, seems buggy.","negative",0.82
+"The documentation could be better but the tool works fine.","neutral",0.75
+"Excellent performance on the evaluation metrics!","positive",0.94
+"This is completely broken and unusable.","negative",0.97
+"It works as expected, nothing special though.","neutral",0.71
+"Outstanding accuracy and very user-friendly interface.","positive",0.91
